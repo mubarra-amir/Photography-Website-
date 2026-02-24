@@ -1,0 +1,168 @@
+* {
+  margin: 0;
+  padding: 0;
+  font-family: Poppins;
+}
+.website_name:hover {
+  font-size: 103px;
+  border-style: solid;
+  border-color: rgb(131, 127, 127);
+  transition: 0.3s linear;
+}
+.website_name {
+  color: white;
+  margin-left: 35%;
+  margin-right: 35%;
+  font-size: 100px;
+  padding: 5px 10px;
+  border-radius: 8px;
+}
+.embed_photos {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  gap: 20px;
+  max-width: 600px;
+  margin: 25px auto 0;
+  color: #ffff;
+}
+.nature:hover {
+  transform: scale(1.05);
+  box-shadow: 0px 2px 4px rgba(255, 255, 255, 0.5);
+}
+.wedding:hover {
+  transform: scale(1.05);
+  box-shadow: 0px 2px 4px rgba(255, 255, 255, 0.5);
+}
+.solo:hover {
+  transform: scale(1.05);
+  box-shadow: 0px 2px 4px rgba(255, 255, 255, 0.5);
+}
+.albums:hover {
+  transform: scale(1.05);
+  box-shadow: 0px 2px 4px rgba(255, 255, 255, 0.5);
+}
+.nature {
+  border-radius: 10px;
+}
+.wedding {
+  border-radius: 10px;
+}
+.solo {
+  border-radius: 10px;
+}
+.albums {
+  border-radius: 10px;
+}
+.main_box {
+  background: url(photo.jpg);
+  height: 100vh;
+  background-size: cover;
+}
+.Btn_one i {
+  /* font-weight: 700;
+  font-size: 30px;
+  color: white;
+  position: absolute;
+  left: 16px;
+  line-height: 60px;
+  cursor: pointer;
+  transition: 0.3s linear; */
+  font-weight: 700;
+  font-size: 30px;
+  color: white;
+  position: fixed;
+  top: 15px;
+  left: 16px;
+  cursor: pointer;
+  transition: 0.3s linear;
+  z-index: 1000;
+}
+.Sidebar {
+  position: fixed;
+  left: -300px;
+  height: 100vh;
+  width: 300px;
+  background-color: rgba(255, 255, 255, 0.1);
+  box-shadow: 0 0 6px rgba(255, 255, 255, 0.5);
+  transition: 0.3s linear;
+}
+.Sidebar .logo {
+  position: absolute;
+  width: 100%;
+  line-height: 60px;
+  box-shadow: 0px 2px 4px rgba(255, 255, 255, 0.5);
+  height: 60px;
+}
+.Sidebar .logo a {
+  position: absolute;
+  left: 50px;
+  color: white;
+  text-decoration: none;
+  font-size: 20px;
+  font-weight: 500;
+}
+
+.Sidebar .Menu {
+  position: absolute;
+  width: 100%;
+  top: 80px;
+}
+.Sidebar .Btn_two i {
+  font-size: 25px;
+  color: grey;
+  line-height: 60px;
+  position: absolute;
+  left: 275px;
+  cursor: pointer;
+  transition: 0.3s linear;
+}
+.Sidebar .Menu li {
+  margin-top: 6px;
+  padding: 14px 20px;
+}
+.Sidebar .Menu i,
+a {
+  color: white;
+  text-decoration: none;
+  font-size: 20px;
+}
+.Sidebar .Menu i {
+  padding-right: 8px;
+}
+.Sidebar .Social_menu {
+  position: absolute;
+  left: 80px;
+  bottom: 50px;
+}
+.Sidebar .Social_menu i {
+  color: white;
+  opacity: 0.5;
+  padding: 0 5px;
+}
+#check {
+  display: none;
+}
+.Sidebar .Menu li:hover {
+  box-shadow: 0 0 4px rgba(255, 255, 255, 0.5);
+}
+.Btn_one i:hover {
+  font-size: 40px;
+}
+.Btn_two i:hover {
+  font-size: 30px;
+}
+.Sidebar .Social_menu i:hover {
+  opacity: 1;
+  transform: scale(1.1);
+}
+#check:checked ~ .Sidebar {
+  left: 0;
+  top: 0;
+}
+#check:checked ~ .Btn_one i {
+  opacity: 0;
+}
+#check:checked ~ .Sidebar.Btn_one i {
+  opacity: 1;
+}
